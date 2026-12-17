@@ -2,7 +2,7 @@
 
 Can in-game context predict whether an NBA shot goes in? This project uses the 2014–15 NBA Shot Logs dataset to compare three classification models and find which factors matter most.
 
-*Final project for DATS 2103 (Data Mining), The George Washington University, April 2026.*
+*Individual final project for DATS 2103 (Data Mining), The George Washington University, April 2026. Built independently by Lamine Diaby.*
 
 ## Results at a glance
 
