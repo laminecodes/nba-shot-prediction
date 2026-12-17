@@ -10,8 +10,10 @@ Can in-game context predict whether an NBA shot goes in? This project uses the 2
 |---|---|---|
 | **Logistic Regression** | **60.6%** | **0.625** |
 | Random Forest | 59.8% | 0.611 |
-| K-Nearest Neighbors | 57.6% | 0.583 |
+| K-Nearest Neighbors | 58.2% | 0.583 |
 | Baseline (always predict "miss") | 54.4% | 0.500 |
+
+*AUROC is measured on the test set of the fifth fold.*
 
 **Logistic Regression performed best.** This was a surprise, since tree-based models usually beat linear ones. With only 9 predictors and a lot of natural randomness in shot-making, a simpler decision boundary held up better.
 
@@ -22,7 +24,7 @@ Random Forest feature importance shows what drives a make:
 | Feature | Importance |
 |---|---|
 | Shot distance | 0.214 |
-| Shot clock remaining | 0.203 |
+| Shot clock remaining | 0.204 |
 | Closest defender distance | 0.179 |
 | Touch time | 0.151 |
 | Shot number | 0.119 |
@@ -60,7 +62,7 @@ Shots closer to the rim, with more time on the shot clock and more space from th
 | File | Description |
 |---|---|
 | `nba_shot_prediction.ipynb` | Full analysis: cleaning, modeling, evaluation, ROC curves |
-| `NBA_Shot_Prediction_Report.pdf` | Written report |
+| `NBA_Shot_Prediction_Report.pdf` | Written report as submitted for class. Its KNN accuracy (57.6%) predates a fix in the notebook, where KNN now predicts on scaled test data (58.2%). |
 
 ## How to run
 
